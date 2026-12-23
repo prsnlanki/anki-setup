@@ -56,7 +56,7 @@
 
 **Why:** a translation deck teaches a native nothing; the gap is in precision (*zanjar*, not *terminar*, a polémica), set phrases, refranes and the norma culta. Cards are all in Spanish. Refranes show their German and English equivalent, which links to the owner's other two decks. Panhispanic because the owner reads and hears Spanish from everywhere; a tag still lets them filter one region.
 
-**Also decided by Claude (pending review):** three note types (Spanish Expression, Spanish Refrán, Spanish Norma), because each asks a different question; a single `audio/` and `common.py` at the language level, shared by the three subdeck folders, instead of copying the Psittacus helpers into each.
+**Also decided by Claude:** three note types (Spanish Expression, Spanish Refrán, Spanish Norma), because each asks a different question; a single `audio/` and `common.py` at the language level, shared by the three subdeck folders, instead of copying the Psittacus helpers into each.
 
 ## 2026-10-23: Decks named in their language; a release per version
 
@@ -66,7 +66,7 @@
 
 **Why:** a moving tag kept no history. GitHub's `releases/latest` is one per repository, not per deck, so a stable per-deck link to the newest file would need a second, duplicated release on every publish; a link bumped in the PR, guarded by CI, is simpler. Folders keep English names (`decks/german/`): they're for the repository, not for study.
 
-**Also decided by Claude (pending review):** `Ausdrücke` for German Expressions; the files are named `Deutsch.apkg` and `Espanol.apkg`, without the accent, because GitHub replaces non-ASCII characters in asset names; Anki shows the deck names from inside the file, so the accent there is intact.
+**Also decided by Claude:** `Ausdrücke` for German Expressions; the files are named `Deutsch.apkg` and `Espanol.apkg`, without the accent, because GitHub replaces non-ASCII characters in asset names; Anki shows the deck names from inside the file, so the accent there is intact.
 
 ## 2026-10-24: An Esperanto deck, with an eSpeak voice
 
@@ -76,7 +76,7 @@
 
 **Why:** eSpeak NG is the only freely available voice that reads Esperanto by its own rules (ĉ, ĝ, ĥ, ĵ, ŝ, ŭ, penultimate stress); the other option, an Italian voice reading a respelled text, sounds more natural but gets several sounds wrong. eSpeak is robotic, but correct.
 
-**Also decided by Claude (pending review):** four subdecks, Vortfarado, Vortprovizo, Korelativoj kaj partikloj and Gramatiko, because an intermediate speaker's gaps are in productive word building, precision, the small words and a few grammar points, not in basic vocabulary; two note types (Esperanto Word, Esperanto Choice) after the Spanish deck's Expression and Norma. eSpeak NG runs from the `espeakng-loader` package through its C library, in the deck's own `speak.py`, rather than as a new Psittacus engine: the deck needs no system install, and the add-on stays as it is. Clips are still named with Psittacus's `cache_name` (engine `espeak`), so Psittacus could adopt the voice later without renaming them.
+**Also decided by Claude:** four subdecks, Vortfarado, Vortprovizo, Korelativoj kaj partikloj and Gramatiko, because an intermediate speaker's gaps are in productive word building, precision, the small words and a few grammar points, not in basic vocabulary; two note types (Esperanto Word, Esperanto Choice) after the Spanish deck's Expression and Norma. eSpeak NG runs from the `espeakng-loader` package through its C library, in the deck's own `speak.py`, rather than as a new Psittacus engine: the deck needs no system install, and the add-on stays as it is. Clips are still named with Psittacus's `cache_name` (engine `espeak`), so Psittacus could adopt the voice later without renaming them.
 
 ## 2026-11-03: Esperanto verbs, like the German ones
 
@@ -86,13 +86,13 @@
 
 **Why:** the rest of the deck is monolingual, and recalling the verb from an Esperanto definition is the same exercise as German's Verben. A verb studied twice under two note types doubles the reviews for nothing.
 
-**Also decided by Claude (pending review):** Verboj is numbered 05, after the existing subdecks, rather than renamed to the front, so no deck needs renaming in Anki; the only step on import is deleting the 46 old Vortprovizo notes (CHANGELOG 2.0.0 gives the search). The 32 verbs also in Vortfarado stay there: that card tests building the word from its root (*el «bona»* → *plibonigi*), a different skill from using it. Definitions may share the verb's root (*validi*: "esti valida"), as PIV's do: in Esperanto the root is the word, and the card tests turning it into the verb's form; only definitions containing the verb itself were rewritten. Transitivity (`tr.`/`ntr.`) is shown on the front, since it decides the sentence (*komenci*/*komenciĝi*). Every verb is spoken, as in German, so the deck grows from 343 to about 4,300 clips (eSpeak, about 20 kB each). The `.xlsx` isn't committed: it also holds the owner's study sessions and stories; `verbs.txt` is the source now.
+**Also decided by Claude:** Verboj is numbered 05, after the existing subdecks, rather than renamed to the front, so no deck needs renaming in Anki; the only step on import is deleting the 46 old Vortprovizo notes (CHANGELOG 2.0.0 gives the search). The 32 verbs also in Vortfarado stay there: that card tests building the word from its root (*el «bona»* → *plibonigi*), a different skill from using it. Definitions may share the verb's root (*validi*: "esti valida"), as PIV's do: in Esperanto the root is the word, and the card tests turning it into the verb's form; only definitions containing the verb itself were rewritten. Transitivity (`tr.`/`ntr.`) is shown on the front, since it decides the sentence (*komenci*/*komenciĝi*). Every verb is spoken, as in German, so the deck grows from 343 to about 4,300 clips (eSpeak, about 20 kB each). The `.xlsx` isn't committed: it also holds the owner's study sessions and stories; `verbs.txt` is the source now.
 
 ## 2026-11-03: Esperanto expressions (06 Esprimoj)
 
 **Question:** the owner asked for the Esperanto deck to grow with expressions and collocations, like German's Ausdrücke. What goes in, and how are the cards made?
 
-**Choice (decided by Claude, pending review):** one subdeck **06 Esprimoj** with four parts: prepositions, collocations, linking words and set phrases, and proverbs from Zamenhof's *Proverbaro Esperanta*. Notes use the existing **Esperanto Word** note type rather than a new one. Verb + preposition pairs already in a Verboj note or sentence (about 210) are left out, as German's Ausdrücke leaves out pairs on a Verben card; the first part covers adjectives and nouns with their preposition instead, plus verbs Verboj doesn't pair. Proverbs are copied word for word from the proofread Wikisource transcription of the 1925 second edition, and checked against it by their number, rather than written from memory; the card gaps the proverb's second half, and every proverb has a Rekoni card, as German's idioms do.
+**Choice (decided by Claude):** one subdeck **06 Esprimoj** with four parts: prepositions, collocations, linking words and set phrases, and proverbs from Zamenhof's *Proverbaro Esperanta*. Notes use the existing **Esperanto Word** note type rather than a new one. Verb + preposition pairs already in a Verboj note or sentence (about 210) are left out, as German's Ausdrücke leaves out pairs on a Verben card; the first part covers adjectives and nouns with their preposition instead, plus verbs Verboj doesn't pair. Proverbs are copied word for word from the proofread Wikisource transcription of the 1925 second edition, and checked against it by their number, rather than written from memory; the card gaps the proverb's second half, and every proverb has a Rekoni card, as German's idioms do.
 
 **Why:** Esperanto's verb + preposition pairs are mostly regular and Verboj already names them; studying them twice doubles the reviews. Adjective and noun pairs (*riĉa je*, *rajto je*) are where speakers of other languages go wrong. A new note type would only rename the same fields. Zamenhof's wording is the reference, so a misremembered proverb would teach the wrong form.
 
